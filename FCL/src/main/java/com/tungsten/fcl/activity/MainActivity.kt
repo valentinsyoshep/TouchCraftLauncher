@@ -277,6 +277,7 @@ class MainActivity : FCLActivity(), OnSelectListener, View.OnClickListener {
                     }
                 }
                 uiManager.init()
+                uiLayout.isUserInputEnabled = false
                 // 滑动切换页面时同步左侧菜单高亮与标题（复用 setSelected 触发 onSelect 的机制）
                 uiManager.pageSelectedListener = { position ->
                     when (position) {
