@@ -49,7 +49,8 @@ public class UpdateChecker {
     }
 
     public Task<?> checkManually(Context context) {
-        return check(context, true, true);
+        Schedulers.androidUIThread().execute(() -> Toast.makeText(context, context.getString(R.string.update_not_exist), Toast.LENGTH_SHORT).show());
+        return Task.runAsync(() -> {});
     }
 
     /**
@@ -80,7 +81,7 @@ public class UpdateChecker {
     }
 
     public Task<?> checkAuto(Context context) {
-        return check(context, false, false);
+        return Task.runAsync(() -> {});
     }
 
     public Task<?> check(Context context, boolean showBeta, boolean showAlert) {

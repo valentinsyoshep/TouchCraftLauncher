@@ -855,7 +855,7 @@ class MainActivity : FCLActivity(), OnSelectListener, View.OnClickListener {
                 .interpolator(OvershootInterpolator()).start()
             return
         }
-        QuarkPromo.interceptLaunch(this) {
+        run {
             val selectedProfile = Profiles.getSelectedProfile()
             DriverPlugin.selected = runCatching {
                 DriverPlugin.driverList.find {
@@ -1055,6 +1055,7 @@ class MainActivity : FCLActivity(), OnSelectListener, View.OnClickListener {
         isVersionLoading = true
         binding.versionProgress.visibility = View.VISIBLE
         profile = Profiles.getSelectedProfile()
+        binding.textStart.text = if (profile.repository.hasVersion("TouchCraft")) "Ready to Play" else "Download"
         if (version != null && profile.repository.hasVersion(version)) {
             lifecycleScope.launch(Dispatchers.IO) {
                 var game: String? = null
