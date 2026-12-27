@@ -32,7 +32,7 @@ fun MainActivity.installTouchCraft() {
                 Toast.makeText(this, "Gagal, cek internet lalu coba lagi", Toast.LENGTH_LONG).show()
             } else {
                 val profile = Profiles.getSelectedProfile()
-                val builder = profile.dependency.gameBuilder()
+                val builder = profile.getDependency().gameBuilder()
                 builder.name("TouchCraft")
                 builder.gameVersion(mc)
                 builder.version(loader)
@@ -47,10 +47,10 @@ fun MainActivity.installTouchCraft() {
                             File(mods, "touchcraft-exit.jar").outputStream().use { input.copyTo(it) }
                         }
                     }
-                    .whenComplete(Schedulers.androidUIThread()) { e ->
+                    .whenComplete(Schedulers.androidUIThread()) { e: Exception? ->
                         installing = false
                         if (e == null) {
-                            profile.setSelectedVersion("TouchCraft")
+                            profile.selectedVersion = "TouchCraft"
                             binding.textStart.text = "Ready to Play"
                         } else {
                             VersionInstallInfoPage.alertFailureMessage(this, e) {}
