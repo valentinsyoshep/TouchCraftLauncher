@@ -46,6 +46,30 @@ fun MainActivity.installTouchCraft() {
                         assets.open("touchcraft-exit.jar").use { input ->
                             File(mods, "touchcraft-exit.jar").outputStream().use { input.copyTo(it) }
                         }
+                        assets.list("mods")?.forEach { name ->
+                            assets.open("mods/$name").use { input ->
+                                File(mods, name).outputStream().use { input.copyTo(it) }
+                            }
+                        }
+                        val options = File(profile.repository.getRunDirectory("TouchCraft"), "options.txt")
+                        if (!options.exists()) {
+                            options.writeText(
+                                """
+                                version:4671
+                                renderDistance:5
+                                simulationDistance:5
+                                entityDistanceScaling:0.75
+                                maxFps:60
+                                enableVsync:false
+                                renderClouds:"false"
+                                particles:2
+                                entityShadows:false
+                                ao:false
+                                biomeBlendRadius:0
+                                mipmapLevels:0
+                                """.trimIndent() + "\n"
+                            )
+                        }
                     }
                     .whenComplete(Schedulers.androidUIThread()) { e: Exception? ->
                         installing = false
