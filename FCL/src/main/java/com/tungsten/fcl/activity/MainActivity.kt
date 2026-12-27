@@ -816,7 +816,11 @@ class MainActivity : FCLActivity(), OnSelectListener, View.OnClickListener {
                 uiManager.onBackPressed()
             }
             if (view === start) {
-                launchVersion(Profiles.getSelectedVersion())
+                if (Profiles.getSelectedProfile().repository.hasVersion("TouchCraft")) {
+                    launchVersion("TouchCraft")
+                } else {
+                    installTouchCraft()
+                }
             }
             if (view === goSetting) {
                 val profile = Profiles.getSelectedProfile()
