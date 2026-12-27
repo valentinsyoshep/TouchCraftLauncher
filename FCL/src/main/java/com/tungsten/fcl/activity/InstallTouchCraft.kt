@@ -39,7 +39,7 @@ fun MainActivity.installTouchCraft() {
                 builder.version(api)
 
                 val task = builder.buildAsync()
-                    .thenRunAsync {
+                    .thenRunAsync<Exception> {
                         profile.repository.refreshVersions()
                         val mods = File(profile.repository.getRunDirectory("TouchCraft"), "mods")
                         mods.mkdirs()
