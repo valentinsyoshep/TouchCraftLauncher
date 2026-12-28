@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="splash_permission_msg">Немає доступу до сховища. Надайте дозвіл TouchCraft By FCLauncher у налаштуваннях.</string>
+    <string name="splash_permission_msg">Немає доступу до сховища. Надайте дозвіл TouchCraft by FCL Launcher у налаштуваннях.</string>
     <string name="splash_permission_grant">Дозволити</string>
     <string name="splash_permission_title">Потрібен дозвіл на доступ до сховища</string>
     <string name="splash_permission_close">Закрити лаунчер</string>
     <string name="splash_permission_settings">Налаштування</string>
     <string name="splash_permission_settings_msg">Ви обрали Заборонити. Надайте доступ до сховища вручну в налаштуваннях.</string>
-    <string name="splash_title">Ласкаво просимо до TouchCraft By FCLauncher</string>
+    <string name="splash_title">Ласкаво просимо до TouchCraft by FCL Launcher</string>
     <string name="splash_eula_error">Не вдалося підтвердити наявність ліцензії через проблеми з підключенням.</string>
     <string name="splash_eula_next">Прийняти та продовжити</string>
     <string name="splash_runtime_title">Встановити середовище виконання лаунчера</string>
@@ -38,7 +38,7 @@
     <string name="plugin_env_config">Налаштувати</string>
     <string name="about_sponsor">Спонсори</string>
     <string name="about_source">Вихідний код</string>
-    <string name="about_desc">TouchCraft By FCLauncher — це лаунчер для запуску Minecraft: Java Edition на пристроях Android.\n\nTouchCraft By FCLauncher розроблений командою FCL-Team.\n\nБільшість функцій TouchCraft By FCLauncher модифіковані на основі HMCLCore. Лаунчер використовує та цитує деякі коди PojavLauncher і Boat, тому, якщо ви плануєте поширювати цей лаунчер, будь ласка, дотримуйтесь ліцензії GPL-v3.</string>
+    <string name="about_desc">TouchCraft by FCL Launcher — це лаунчер для запуску Minecraft: Java Edition на пристроях Android.\n\nTouchCraft By TouchCraft by FCL Launcher розроблений командою FCL-Team.\n\nБільшість функцій TouchCraft by FCL Launcher модифіковані на основі HMCLCore. Лаунчер використовує та цитує деякі коди PojavLauncher і Boat, тому, якщо ви плануєте поширювати цей лаунчер, будь ласка, дотримуйтесь ліцензії GPL-v3.</string>
     <string name="account_add_server">Сервер автентифікації</string>
     <string name="account_add_server_url">URL-адреса сервера</string>
     <string name="account_add_server_name">Назва сервера</string>
@@ -563,10 +563,10 @@
     <string name="modpack_type_curse_tolerable_error">Не вдалося завантажити залежності, ви можете спробувати продовжити завантаження, запустивши цей профіль гри.</string>
     <string name="modpack_type_curse_error">Не вдалося завантажити залежності з CurseForge. Повторіть спробу або використовуйте проксі-з’єднання.</string>
     <string name="modpack_type_curse_not_found">Деякі залежності більше не доступні, спробуйте встановити новішу версію модпака.</string>
-    <string name="modpack_type_manual_warning">Цей модпак зібрано вручну автором і може містити власний лаунчер. Рекомендується розпакувати архів і спробувати запустити гру за допомогою нього. FCL може імпортувати цей модпак, але коректна робота не гарантується. Продовжити?</string>
+    <string name="modpack_type_manual_warning">Цей модпак зібрано вручну автором і може містити власний лаунчер. Рекомендується розпакувати архів і спробувати запустити гру за допомогою нього. TouchCraft by FCL Launcher може імпортувати цей модпак, але коректна робота не гарантується. Продовжити?</string>
     <string name="modpack_type_mcbbs">Тип MCBBS</string>
     <string name="modpack_type_hmcl">Тип HMCL</string>
-    <string name="modpack_type_mcbbs_export">Може бути імпортовано FCL, HMCL і MultiMC</string>
+    <string name="modpack_type_mcbbs_export">Може бути імпортовано TouchCraft by FCL Launcher, HMCL і MultiMC</string>
     <string name="modpack_type_server">Автоматичне оновлення модпака з сервера</string>
     <string name="modpack_type_server_export">Дозволяє власнику сервера віддалено оновлювати профіль гри</string>
     <string name="modpack_type_server_malformed">Неправильний маніфест модпака. Зверніться до виробника модпак сервера, щоб виправити цю проблему.</string>
@@ -871,7 +871,7 @@
     <string name="modpack_download_warn_title">Попередження</string>
     <string name="modpack_download_warn_msg">Більшість модпаків розроблені для ПК, тому можливі збої. Розробник лаунчера не несе відповідальності за сумісність модпаків.</string>
     <string name="guide_theme2">Якщо текст справа відображається нечітко, натисніть тут, потім «Налаштування лаунчера» і виберіть «Додатковий колір теми»</string>
-    <string name="guide_share_log">Натисніть і утримуйте тут, щоб поділитися логом гри (latest_game.log).</string>
+    <string name="guide_share_log">Press here for TouchCraft Official Community</string>
     <string name="joystick_l">Лівий стік</string>
     <string name="gamepad_dpad">Хрестовина</string>
     <string name="gamepad_button_binding">Прив\'язка кнопок геймпада</string>
@@ -924,7 +924,7 @@
     <string name="file_browser_share_title">Поділитися файлом</string>
     <string name="file_browser_share_message">Ви впевнені, що хочете поділитися цим файлом?</string>
     <string name="crash_reporter_title">Звіт про помилку</string>
-    <string name="crash_reporter_hint">У TouchCraft By FCLauncher сталася критична помилка. Зверніться до розробника або спільноти за допомогою.</string>
+    <string name="crash_reporter_hint">У TouchCraft by FCL Launcher сталася критична помилка. Зверніться до розробника або спільноти за допомогою.</string>
     <string name="crash_reporter_restart">Перезапустити</string>
     <string name="crash_reporter_close">Вийти</string>
     <string name="crash_reporter_copy">Копіювати</string>

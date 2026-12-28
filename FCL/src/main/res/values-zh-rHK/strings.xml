@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="splash_agreement">FCL需要儲存權限以管理/讀取遊戲文件，FCL喺GitHub上完全開源，請唔使擔心你嘅數據安全。權限只係用於正常運行遊戲，冇任何安全問題。</string>
-    <string name="splash_permission_msg">冇儲存權限，請授予 TouchCraft By FCLauncher 權限。</string>
+    <string name="splash_agreement">TouchCraft by FCL Launcher需要儲存權限以管理/讀取遊戲文件，TouchCraft by FCL Launcher喺GitHub上完全開源，請唔使擔心你嘅數據安全。權限只係用於正常運行遊戲，冇任何安全問題。</string>
+    <string name="splash_permission_msg">冇儲存權限，請授予 TouchCraft by FCL Launcher 權限。</string>
     <string name="splash_permission_grant">授予</string>
     <string name="splash_permission_title">需要儲存權限</string>
     <string name="splash_permission_close">關閉應用</string>
     <string name="splash_permission_settings">去設定</string>
     <string name="splash_permission_settings_msg">你已選擇永不授權，請喺設定中手動授予儲存權限。</string>
-    <string name="notification_permission">FCL需要發佈通知嘅權限，防止無法正常安裝/啟動遊戲。</string>
-    <string name="splash_title">歡迎使用 TouchCraft By FCLauncher</string>
+    <string name="notification_permission">TouchCraft by FCL Launcher需要發佈通知嘅權限，防止無法正常安裝/啟動遊戲。</string>
+    <string name="splash_title">歡迎使用 TouchCraft by FCL Launcher</string>
     <string name="splash_eula_error">無法獲取用戶協議，請檢查網絡。</string>
     <string name="splash_eula_next">同意並繼續</string>
     <string name="splash_runtime_title">安裝或更新運行環境</string>
@@ -40,7 +40,7 @@
     <string name="plugin_env_config">配置</string>
     <string name="about_sponsor">贊助</string>
     <string name="about_source">開源</string>
-    <string name="about_desc">TouchCraft By FCLauncher 係一個 Android Minecraft 啟動器，讓用戶能夠喺 Android 設備上啟動 Minecraft: Java Edition。\n\nTouchCraft By FCLauncher 由 FCL-Team 開發。\n\nTouchCraft By FCLauncher 嘅主要功能係基於 HMCLCore 修改而成。\n\n該應用借鑒和引用咗一啲 PojavLauncher 同 Boat 嘅源碼，所以如果你要傳播分發該軟件，請遵循 GPL-v3 協議。</string>
+    <string name="about_desc">TouchCraft by FCL Launcher 係一個 Android Minecraft 啟動器，讓用戶能夠喺 Android 設備上啟動 Minecraft: Java Edition。\n\nTouchCraft By TouchCraft by FCL Launcher 由 FCL-Team 開發。\n\nTouchCraft By TouchCraft by FCL Launcher 嘅主要功能係基於 HMCLCore 修改而成。\n\n該應用借鑒和引用咗一啲 PojavLauncher 同 Boat 嘅源碼，所以如果你要傳播分發該軟件，請遵循 GPL-v3 協議。</string>
     <string name="account_add_server">添加認證伺服器</string>
     <string name="account_add_server_url">伺服器地址</string>
     <string name="account_add_server_name">伺服器名稱</string>
@@ -358,7 +358,7 @@
     <string name="folder_config">瀏覽配置文件夾</string>
     <string name="folder_game">瀏覽遊戲文件夾</string>
     <string name="folder_log">瀏覽日誌文件夾</string>
-    <string name="folder_fcl_log">瀏覽FCL日誌文件夾</string>
+    <string name="folder_fcl_log">瀏覽TouchCraft by FCL Launcher日誌文件夾</string>
     <string name="folder_mod">瀏覽模組文件夾</string>
     <string name="folder_resourcepacks">瀏覽資源包文件夾</string>
     <string name="folder_saves">瀏覽存檔文件夾</string>
@@ -630,13 +630,13 @@
     <string name="modpack_type_manual_warning">該整合包由發佈者手動打包，其中可能已經包含啟動器，建議嘗試解壓後使用其自帶嘅啟動器運行遊戲。\nFCL 可以嘗試導入該整合包，但唔保證可用性，是否繼續？</string>
     <string name="modpack_type_mcbbs">我的世界中文論壇整合包標準</string>
     <string name="modpack_type_hmcl">HMCL 整合包</string>
-    <string name="modpack_type_mcbbs_export">可以被 FCL，HMCL 同 MultiMC 導入</string>
+    <string name="modpack_type_mcbbs_export">可以被 TouchCraft by FCL Launcher，HMCL 同 MultiMC 導入</string>
     <string name="modpack_type_modrinth">Modrinth</string>
     <string name="modpack_type_multimc">MultiMC</string>
     <string name="modpack_type_server">伺服器自動更新整合包</string>
     <string name="modpack_type_server_export">允許伺服器管理員遠程更新遊戲客戶端</string>
     <string name="modpack_type_server_malformed">伺服器整合包配置格式錯誤，請聯繫伺服器管理員解決此問題</string>
-    <string name="modpack_unsupported">TouchCraft By FCLauncher 唔支持該整合包格式</string>
+    <string name="modpack_unsupported">TouchCraft by FCL Launcher 唔支持該整合包格式</string>
     <string name="modpack_update">正在升級整合包</string>
     <string name="modpack_wizard">導出整合包嚮導</string>
     <string name="modpack_wizard_step_1">基本設置</string>
@@ -994,7 +994,7 @@
     <string name="modpack_download_warn_title">注意</string>
     <string name="modpack_download_warn_msg">喺安裝前，你需要明白，絕大多數整合包都係畀電腦端製作嘅，所以當你嘗試啟動時會有極大概率出現崩潰或其他問題，呢往往唔係喺啟動器層面上能解決嘅問題。所以你需要自己了解相關知識後嘗試自己解決，或尋求其他人幫忙（唔好詢問啟動器開發者！）。</string>
     <string name="guide_theme2">如果你發現右側嘅文字顏色睇唔清可以喺點擊呢度，再點擊「啟動器設置」，設置裡面嘅「次要主題色」即可</string>
-    <string name="guide_share_log">長按呢度分享遊戲日誌（latest_game.log）。</string>
+    <string name="guide_share_log">Press here for TouchCraft Official Community</string>
     <string name="menu_settings_gamepad_button_binding">按鍵綁定</string>
     <string name="menu_settings_gamepad_open_button">打開</string>
     <string name="joystick_l">左搖桿</string>
@@ -1056,7 +1056,7 @@
     <string name="file_browser_share_title">分享檔案</string>
     <string name="file_browser_share_message">你確定要分享此檔案嗎？</string>
     <string name="crash_reporter_title">崩潰報告</string>
-    <string name="crash_reporter_hint">TouchCraft By FCLauncher 遇到無法解決嘅錯誤，請向開發者或其他人求助。</string>
+    <string name="crash_reporter_hint">TouchCraft by FCL Launcher 遇到無法解決嘅錯誤，請向開發者或其他人求助。</string>
     <string name="crash_reporter_restart">重新啟動軟件</string>
     <string name="crash_reporter_close">退出軟件</string>
     <string name="crash_reporter_copy">複製日誌</string>

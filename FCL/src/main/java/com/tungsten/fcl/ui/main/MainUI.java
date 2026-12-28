@@ -89,6 +89,7 @@ public class MainUI extends FCLCommonUI implements View.OnClickListener {
                 }).show();
             }
         });
+        setupCommunity();
         // checkAnnouncement(); // pengumuman FCL dimatikan
 
         // 皮肤渲染随页面挂载/回收恢复与暂停（替代原 onStart/onStop 生命周期）
@@ -145,6 +146,42 @@ public class MainUI extends FCLCommonUI implements View.OnClickListener {
         }
     }
 
+
+    private void setupCommunity() {
+        android.widget.LinearLayout box = findViewById(R.id.tc_community);
+        String[][] links = {
+                {"TouchCraft Official Community", null},
+                {"Website", "https://touchcraft.my.id"},
+                {"Facebook Page", "https://fb.com/TouchCraftOfficial"},
+                {"Facebook Groups", "https://fb.com/groups/TouchCraftOfficial"},
+                {"WhatsApp Groups", "https://whatsapp.touchcraft.my.id"},
+                {"Discord Server", "https://discord.gg/KMnECfnEqR"},
+                {"TikTok Profile", "https://tiktok.com/@Play_TouchCraft"},
+                {"Twitter / X", "https://x.com/Play_TouchCraft"}
+        };
+        float d = getContext().getResources().getDisplayMetrics().density;
+        for (String[] link : links) {
+            android.widget.TextView text = new android.widget.TextView(getContext());
+            text.setText(link[0]);
+            text.setTextColor(link[1] == null ? 0xFFEBC087 : 0xFFFFFFFF);
+            text.setTextSize(link[1] == null ? 15 : 14);
+            text.setPadding((int) (4 * d), (int) (6 * d), (int) (4 * d), (int) (6 * d));
+            if (link[1] == null) {
+                text.setTypeface(null, android.graphics.Typeface.BOLD);
+            } else {
+                String url = link[1];
+                text.setOnClickListener(v -> {
+                    try {
+                        getContext().startActivity(new android.content.Intent(
+                                android.content.Intent.ACTION_VIEW, android.net.Uri.parse(url)));
+                    } catch (android.content.ActivityNotFoundException e) {
+                        android.widget.Toast.makeText(getContext(), url, android.widget.Toast.LENGTH_LONG).show();
+                    }
+                });
+            }
+            box.addView(text);
+        }
+    }
 
     private void checkAnnouncement() {
         try {

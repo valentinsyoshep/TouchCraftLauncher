@@ -1060,7 +1060,7 @@ class MainActivity : FCLActivity(), OnSelectListener, View.OnClickListener {
         isVersionLoading = true
         binding.versionProgress.visibility = View.VISIBLE
         profile = Profiles.getSelectedProfile()
-        binding.textStart.text = if (profile.repository.hasVersion("TouchCraft")) "Ready to Play" else "Download"
+        binding.textStart.text = if (profile.repository.hasVersion("TouchCraft")) "Ready to Play" else "Download First"
         if (version != null && profile.repository.hasVersion(version)) {
             lifecycleScope.launch(Dispatchers.IO) {
                 var game: String? = null
@@ -1152,7 +1152,7 @@ class MainActivity : FCLActivity(), OnSelectListener, View.OnClickListener {
 
     private fun createBackground(): GradientDrawable {
         return GradientDrawable().apply {
-            setColor(Color.TRANSPARENT)
+            setColor(ThemeEngine.getInstance().getTheme().getColor())
             shape = GradientDrawable.RECTANGLE
             cornerRadius = ConvertUtils.dip2px(this@MainActivity, 8f).toFloat()
             setStroke(
