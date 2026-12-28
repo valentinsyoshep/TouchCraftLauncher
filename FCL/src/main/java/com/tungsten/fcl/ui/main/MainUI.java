@@ -149,37 +149,56 @@ public class MainUI extends FCLCommonUI implements View.OnClickListener {
 
     private void setupCommunity() {
         android.widget.LinearLayout box = findViewById(R.id.tc_community);
+        box.removeAllViews();
         String[][] links = {
-                {"TouchCraft Official Community", null},
-                {"Website", "https://touchcraft.my.id"},
-                {"Facebook Page", "https://fb.com/TouchCraftOfficial"},
-                {"Facebook Groups", "https://fb.com/groups/TouchCraftOfficial"},
-                {"WhatsApp Groups", "https://whatsapp.touchcraft.my.id"},
-                {"Discord Server", "https://discord.gg/KMnECfnEqR"},
-                {"TikTok Profile", "https://tiktok.com/@Play_TouchCraft"},
-                {"Twitter / X", "https://x.com/Play_TouchCraft"}
+                {"🌍  Website", "https://touchcraft.my.id", "#C68642"},
+                {"📘  Facebook Page", "https://fb.com/TouchCraftOfficial", "#1877F2"},
+                {"👥  Facebook Groups", "https://fb.com/groups/TouchCraftOfficial", "#1565C0"},
+                {"💬  WhatsApp Groups", "https://whatsapp.touchcraft.my.id", "#1E9E4A"},
+                {"🎧  Discord Server", "https://discord.gg/KMnECfnEqR", "#5865F2"},
+                {"🎵  TikTok", "https://tiktok.com/@Play_TouchCraft", "#111111"},
+                {"✖  Twitter / X", "https://x.com/Play_TouchCraft", "#333333"}
         };
         float d = getContext().getResources().getDisplayMetrics().density;
+
+        android.widget.TextView header = new android.widget.TextView(getContext());
+        header.setText("⛏ TouchCraft Official Community ⛏");
+        header.setTextColor(0xFFEBC087);
+        header.setTextSize(14);
+        header.setTypeface(null, android.graphics.Typeface.BOLD);
+        header.setGravity(android.view.Gravity.CENTER);
+        header.setPadding(0, (int) (2 * d), 0, (int) (6 * d));
+        box.addView(header);
+
         for (String[] link : links) {
-            android.widget.TextView text = new android.widget.TextView(getContext());
-            text.setText(link[0]);
-            text.setTextColor(link[1] == null ? 0xFFEBC087 : 0xFFFFFFFF);
-            text.setTextSize(link[1] == null ? 15 : 14);
-            text.setPadding((int) (4 * d), (int) (6 * d), (int) (4 * d), (int) (6 * d));
-            if (link[1] == null) {
-                text.setTypeface(null, android.graphics.Typeface.BOLD);
-            } else {
-                String url = link[1];
-                text.setOnClickListener(v -> {
-                    try {
-                        getContext().startActivity(new android.content.Intent(
-                                android.content.Intent.ACTION_VIEW, android.net.Uri.parse(url)));
-                    } catch (android.content.ActivityNotFoundException e) {
-                        android.widget.Toast.makeText(getContext(), url, android.widget.Toast.LENGTH_LONG).show();
-                    }
-                });
-            }
-            box.addView(text);
+            android.widget.TextView button = new android.widget.TextView(getContext());
+            button.setText(link[0]);
+            button.setTextColor(0xFFFFFFFF);
+            button.setTextSize(13);
+            button.setTypeface(null, android.graphics.Typeface.BOLD);
+            button.setPadding((int) (12 * d), (int) (7 * d), (int) (12 * d), (int) (7 * d));
+
+            android.graphics.drawable.GradientDrawable shape = new android.graphics.drawable.GradientDrawable();
+            shape.setColor(android.graphics.Color.parseColor(link[2]));
+            shape.setCornerRadius(10 * d);
+            shape.setStroke((int) d, 0x66FFFFFF);
+            button.setBackground(shape);
+
+            android.widget.LinearLayout.LayoutParams params = new android.widget.LinearLayout.LayoutParams(
+                    android.widget.LinearLayout.LayoutParams.MATCH_PARENT,
+                    android.widget.LinearLayout.LayoutParams.WRAP_CONTENT);
+            params.topMargin = (int) (5 * d);
+
+            String url = link[1];
+            button.setOnClickListener(v -> {
+                try {
+                    getContext().startActivity(new android.content.Intent(
+                            android.content.Intent.ACTION_VIEW, android.net.Uri.parse(url)));
+                } catch (android.content.ActivityNotFoundException e) {
+                    android.widget.Toast.makeText(getContext(), url, android.widget.Toast.LENGTH_LONG).show();
+                }
+            });
+            box.addView(button, params);
         }
     }
 
