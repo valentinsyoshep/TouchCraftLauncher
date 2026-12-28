@@ -93,3 +93,26 @@ fun MainActivity.installTouchCraft() {
             }
         }.start()
 }
+/** Menyamakan mod bawaan APK dengan folder mods, supaya update APK ikut memperbarui mod. */
+fun MainActivity.syncTouchCraftMods() {
+    runCatching {
+        val mods = File(Profiles.getSelectedProfile().repository.getRunDirectory("TouchCraft"), "mods")
+        mods.mkdirs()
+        val bundled = assets.list("mods").orEmpty().associateBy({ it }, { "mods/$it" }) +
+                ("touchcraft-exit.jar" to "touchcraft-exit.jar")
+        val record = File(mods, ".touchcraft-mods")
+        val old = if (record.exists()) record.readLines() else emptyList()
+        // mod lama bawaan launcher dihapus agar tidak dobel
+        val prefixes = listOf("sodium-fabric-", "entityculling-fabric-", "ferritecore-", "ImmediatelyFast-Fabric-")
+        mods.listFiles().orEmpty().forEach { file ->
+            val isOurs = file.name in old || prefixes.any { file.name.startsWith(it) }
+            if (isOurs && file.name !in bundled) file.delete()
+        }
+        bundled.forEach { (name, path) ->
+            assets.open(path).use { input -> File(mods, name).outputStream().use { input.copyTo(it) } }
+        }
+        record.writeText(bundled.keys.joinToString("\n"))
+    }.onFailure {
+        Toast.makeText(this, "Gagal memperbarui mod", Toast.LENGTH_SHORT).show()
+    }
+}

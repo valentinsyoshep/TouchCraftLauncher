@@ -818,6 +818,7 @@ class MainActivity : FCLActivity(), OnSelectListener, View.OnClickListener {
             }
             if (view === start) {
                 if (Profiles.getSelectedProfile().repository.hasVersion("TouchCraft")) {
+                    syncTouchCraftMods()
                     launchVersion("TouchCraft")
                 } else {
                     installTouchCraft()
